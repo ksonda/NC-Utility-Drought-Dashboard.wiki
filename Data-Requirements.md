@@ -1,12 +1,17 @@
 # Questions
 
-## Q1: 
+## 1. What is the status of the water supply supplying my home and/or place of work?
 
-### Visualized parameters
+### 1.V Visualized parameters
 
-#### V1
+#### 1.V.a. Location within service area 
 
-##### Raw Data Source
+Raw data: Service Area boundaries (shp/kml/geoJSON)
+
+#### 1.V.b. Location/shape of water supply of the service area
+
+Raw data: Location area boundaries (shp/kml/geoJSON)
+
 
 #### V2
 
