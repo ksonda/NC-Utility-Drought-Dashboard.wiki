@@ -12,6 +12,9 @@ Raw data: Service Area boundaries (shp/kml/geoJSON)
 
 Raw data: Location area boundaries (shp/kml/geoJSON)
 
+#### 1.V.c Official drought policy determinations
+
+Raw data: Policy determinations and descriptions for each utility
 
 #### V2
 
