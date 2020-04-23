@@ -16,9 +16,13 @@ Raw data: Location area boundaries (shp/kml/geoJSON)
 
 Raw data: Policy determinations and descriptions for each utility
 
-#### V2
+#### 
 
-## Q2
+## How bad are current "drought" conditions?
+
+### 2.V. Visualized Parameters
+
+
 
 ## Q3
 
