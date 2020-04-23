@@ -22,7 +22,7 @@
 - % of USACE pools remaining
 - Daily water produced (historical)
 - Service population/ per capita demand (daily)
-- 
+- above by customer class?
 
 #### 1.V.e General water availability conditions
 - Stream gages (relative to 'normal')
